@@ -1,0 +1,70 @@
+# — Visual Studio / .NET —
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.csproj.user
+*.rsuser
+
+# Testes / cobertura
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+
+# Pacotes/restos de ferramentas
+packages/
+.nuget/
+*.nupkg
+*.snupkg
+
+# Logs e artefatos
+logs/
+*.log
+
+# Cache/temporários comuns
+*.tmp
+*.temp
+*.bak
+*.swp
+*.DS_Store
+Thumbs.db
+
+# Rider / ReSharper / VS Code
+.idea/
+.ReSharper*/
+*_ReSharper.*/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Publicação
+[Bb]uild/
+[Ll]og/
+[Tt]est[Rr]esult*/
+[Bb]enchmarkDotNet.Artifacts/
+**/PublishProfiles/
+
+# — EF / Banco (não versionar o arquivo do SQLite) —
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# ⚠️ Mantenha as MIGRATIONS versionadas (não ignore a pasta)!
+# (sem regra específica aqui; só este comentário para lembrar)
+
+# — Configuração / segredos —
+appsettings.*.local.json
+appsettings.Local.json
+secrets.json
+
+# (opcional) Se você for gerar arquivos .http/.rest de testes locais:
+*.http
+*.rest

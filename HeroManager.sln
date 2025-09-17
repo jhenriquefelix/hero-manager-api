@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HeroManager.Api", "HeroManager\HeroManager.Api.csproj", "{4D21279E-45EF-40E4-85DE-7DE461EEAEF0}"
+	ProjectSection(ProjectDependencies) = postProject
+		{2F064776-CAE8-46B6-AB02-3E526F1E8E11} = {2F064776-CAE8-46B6-AB02-3E526F1E8E11}
+		{785404DD-6EB2-40B9-AC32-17ABB7755D10} = {785404DD-6EB2-40B9-AC32-17ABB7755D10}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HeroManager.Domain", "HeroManager.Domain\HeroManager.Domain.csproj", "{B2FD7A3E-CFA3-4760-9E93-48C43E059305}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HeroManager.Application", "HeroManager.Application\HeroManager.Application.csproj", "{785404DD-6EB2-40B9-AC32-17ABB7755D10}"
+	ProjectSection(ProjectDependencies) = postProject
+		{B2FD7A3E-CFA3-4760-9E93-48C43E059305} = {B2FD7A3E-CFA3-4760-9E93-48C43E059305}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HeroManager.Infrastructure", "HeroManager.Infrastructure\HeroManager.Infrastructure.csproj", "{2F064776-CAE8-46B6-AB02-3E526F1E8E11}"
+	ProjectSection(ProjectDependencies) = postProject
+		{785404DD-6EB2-40B9-AC32-17ABB7755D10} = {785404DD-6EB2-40B9-AC32-17ABB7755D10}
+		{B2FD7A3E-CFA3-4760-9E93-48C43E059305} = {B2FD7A3E-CFA3-4760-9E93-48C43E059305}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HeroManager.Tests", "HeroManager.Tests\HeroManager.Tests.csproj", "{5D9FD9C8-5E9B-4D75-AEDD-67BBDC7CB107}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4D21279E-45EF-40E4-85DE-7DE461EEAEF0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D21279E-45EF-40E4-85DE-7DE461EEAEF0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D21279E-45EF-40E4-85DE-7DE461EEAEF0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D21279E-45EF-40E4-85DE-7DE461EEAEF0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2FD7A3E-CFA3-4760-9E93-48C43E059305}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2FD7A3E-CFA3-4760-9E93-48C43E059305}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2FD7A3E-CFA3-4760-9E93-48C43E059305}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2FD7A3E-CFA3-4760-9E93-48C43E059305}.Release|Any CPU.Build.0 = Release|Any CPU
+		{785404DD-6EB2-40B9-AC32-17ABB7755D10}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{785404DD-6EB2-40B9-AC32-17ABB7755D10}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{785404DD-6EB2-40B9-AC32-17ABB7755D10}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{785404DD-6EB2-40B9-AC32-17ABB7755D10}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2F064776-CAE8-46B6-AB02-3E526F1E8E11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F064776-CAE8-46B6-AB02-3E526F1E8E11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F064776-CAE8-46B6-AB02-3E526F1E8E11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F064776-CAE8-46B6-AB02-3E526F1E8E11}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5D9FD9C8-5E9B-4D75-AEDD-67BBDC7CB107}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D9FD9C8-5E9B-4D75-AEDD-67BBDC7CB107}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D9FD9C8-5E9B-4D75-AEDD-67BBDC7CB107}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D9FD9C8-5E9B-4D75-AEDD-67BBDC7CB107}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
