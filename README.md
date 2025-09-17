@@ -22,9 +22,16 @@ CRUD completo de heróis, associação de **superpoderes** e documentação via 
 
 ## 🚀 Como rodar
 
-### 1) Configuração
+### 1) Configuração do BD
 `src/HeroManager.Api/appsettings.json`:
-```json
+`json
 {
   "ConnectionStrings": { "Default": "Data Source=heromanager.db" }
-}
+}`
+
+### 1) Subir API
+- dotnet restore
+- dotnet run --project src/HeroManager.Api/HeroManager.Api.csproj
+
+- Swagger: https://localhost:{porta}/swagger
+- O banco é criado/atualizado na primeira execução; os superpoderes são “semeados” no OnModelCreating.
